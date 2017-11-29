@@ -53,4 +53,15 @@ And schema_salad_tool check.
 |46|count-lines11-wf.cwl|file1-null.json|NG|valid|
 |47|count-lines11-wf.cwl|cat-job.json|NG|valid|
 |48|revsort.cwl|revsort-job.json|NG|valid|
-|49|cat5-tool.cwl|cat-job.json|NG|NG|
+|49|cat5-tool.cwl|cat-job.json|NG|valid(ただしundefinedがあるよといわれる)|
+|50|search.cwl|search-job.json|NG|valid|
+|51|rename.cwl|rename-job.json|NG|valid|
+|52|wc4-tool.cwl|wc-job.json|NG|valid|
+|53|schemadef-tool.cwl|schemadef-job.json|NG|valid|
+|54|schemadef-wf.cwl|schemadef-job.json|NG|valid|
+|55|params.cwl|empty.json|NG|valid|
+|56|params2.cwl|empty.json|NG|valid|
+|57|metadata.cwl|cat-job.json|NG|valid|
+|58|formattest.cwl|formattest-job.json|NG|valid|
+|59|formattest2.cwl|formattest2-job.json|NG|valid|
+|60|formattest3.cwl|formattest2-job.json|NG|valid|
