@@ -65,3 +65,12 @@ And schema_salad_tool check.
 |58|formattest.cwl|formattest-job.json|NG|valid|
 |59|formattest2.cwl|formattest2-job.json|NG|valid|
 |60|formattest3.cwl|formattest2-job.json|NG|valid|
+|61|optional-output.cwl|cat-job.json|NG|valid|
+|62|step-valuefrom-wf.cwl|step-valuefrom-wf.json|NG|valid|
+|63|step-valuefrom2-wf.cwl|step-valuefrom-job.json|NG|valid|
+|64|step-valuefrom3-wf.cwl|step-valuefrom-job.json|NG|valid|
+|65|record-output.cwl|record-output-job.json|NG|valid|
+|66|test-cwl-out.cwl|empty.json|NG|valid|
+|67|test-cwl-out2.cwl|empty.json|NG|valid|
+|68|glob-expr-list.cwl|abc.json|NG|valid|
+|69|scatter-valuefrom-wf1.cwl|scatter-valuefrom-job1.json|NG|NG|
