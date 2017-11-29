@@ -111,3 +111,8 @@ And schema_salad_tool check.
 |104|initialwork-path.cwl|wc-job.json|NG|valid|
 |105|count-lines12-wf.cwl|count-lines6-job.json|NG|valid|
 |106|sum-wf.cwl|sum-job.json|NG|valid|
+|107|shellchar.cwl|empty.json|NG|valid|
+|108|shellchar2.cwl|empty.json|NG|valid|
+|109|writable-dir.cwl|empty.json|NG|valid|
+|110|dynresreq.cwl|dynresreq-job.json|NG|valid|
+|111|cat3-nodocker.cwl|file-literal.yml|NG|valid|
