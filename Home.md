@@ -85,3 +85,13 @@ And schema_salad_tool check.
 |78|dir3.cwl|dir3-job.yml|NG|valid|
 |79|dir4.cwl|dir4-job.yml|NG|valid|
 |80|dir5.cwl|dir-job.yml|NG|valid|
+|81|stagefile.cwl|stagefile-job.yml|NG|valid|
+|82|cat3-tool.cwl|file-literal.yml|NG|valid|
+|83|example/linkfile.cwl|examples/arguments-job.yml|NG|valid(ディレクトリがexampleなのと、javacを要求するのをかえたほうがよい)|
+|84|nameroot.cwl|wc-job.json|NG|valid|
+|85|dir6.cwl|dir-job.yml|NG|valid|
+|86|nested-array.cwl|nested-array-job.yml|NG|valid|
+|87|envvar.cwl|empty.json|NG|valid|
+|88|envvar2.cwl|empty.json|NG|valid|
+|89|js-expr-req-wf.cwl|NG|valid|
+|90|initialworkdirrequirement-docker-out.cwl|initialworkdirrequirement-docker-out-job.json|NG|valid|
