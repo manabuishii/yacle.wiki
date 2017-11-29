@@ -35,5 +35,7 @@ And schema_salad_tool check.
 |28|count-lines5-wf.cwl|wc-job.json|NG|valid|
 |29|env-tool1.cwl|env-job.json|NG|valid|
 |30|scatter-wf1.cwl|scatter-job1.json|NG|NG|
+|31|scatter-wf2.cwl|scatter-job2.json|NG|valid|
+
 
 
