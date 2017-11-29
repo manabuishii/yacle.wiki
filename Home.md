@@ -11,5 +11,14 @@ And schema_salad_tool check.
 |4|cat1-testcli.cwl|cat-job.json|NG|valid|
 |5|cat1-testcli.cwl|cat-n-job.json|OK|valid|
 |6|template-tool.cwl|cat-job.json|NG|valid|
+|7|cat3-tool.cwl|cat-job.json|NG|valid|
+|8|cat3-tool-shortcut.cwl|cat-job.json|NG|valid|
+|9|cat3-tool-mediumcut.cwl|cat-job.json|NG|valid|
+|10|stderr.cwl|empty.json|NG|valid|
+|11|stderr-shortcut.cwl|empty.json|NG|valid|
+|12|stderr-mediumcut.cwl|empty.json|NG|valid|
+|13|cat4-tool.cwl|cat-job.json|NG|valid|
+|14|null-expression1-tool.cwl|empty.json|NG|valid|
+
 
 
