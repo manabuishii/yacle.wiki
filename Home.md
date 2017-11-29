@@ -19,6 +19,15 @@ And schema_salad_tool check.
 |12|stderr-mediumcut.cwl|empty.json|NG|valid|
 |13|cat4-tool.cwl|cat-job.json|NG|valid|
 |14|null-expression1-tool.cwl|empty.json|NG|valid|
+|15|null-expression1-tool.cwl|null-expression1-job.json|NG|valid|
+|16|null-expression1-tool.cwl|null-expression2-job.json|NG|valid|
+|17|null-expression2-tool.cwl|null-expression2-job.json|NG|valid|
+|18|wc-tool.cwl|wc-job.json|NG|valid|
+|19|parseInt-tool.cwl|parseInt-job.json|NG|valid|
+|20|wc2-tool.cwl|wc-job.json|NG|valid|
+|21|count-lines1-wf.cwl|wc-job.json|NG|valid|
+|20||wc-job.json|NG|valid|
+|21|count-lines2-wf.cwl|wc-job.json|NG|NG|
 
 
 
