@@ -105,3 +105,9 @@ And schema_salad_tool check.
 |98|inline-js.cwl|empty.json|NG|valid|
 |99|recursive-input-directory.cwl|recursive-input-directory.yml|NG|valid|
 |100|null-defined.cwl|empty.json|NG|valid|
+|101|null-defined.cwl|cat-job.json|NG|valid|
+|102|revsort-packed.cwl|revsort-job.json|NG|valid|
+|103|basename-fields-test.cwl|basename-fields-job.yml|NG|valid|
+|104|initialwork-path.cwl|wc-job.json|NG|valid|
+|105|count-lines12-wf.cwl|count-lines6-job.json|NG|valid|
+|106|sum-wf.cwl|sum-job.json|NG|valid|
