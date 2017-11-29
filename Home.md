@@ -26,8 +26,7 @@ And schema_salad_tool check.
 |19|parseInt-tool.cwl|parseInt-job.json|NG|valid|
 |20|wc2-tool.cwl|wc-job.json|NG|valid|
 |21|count-lines1-wf.cwl|wc-job.json|NG|valid|
-|20||wc-job.json|NG|valid|
-|21|count-lines2-wf.cwl|wc-job.json|NG|NG|
+|22|count-lines2-wf.cwl|wc-job.json|NG|NG|
 
 
 
