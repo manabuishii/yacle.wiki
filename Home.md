@@ -87,7 +87,7 @@ And schema_salad_tool check.
 |80|dir5.cwl|dir-job.yml|NG|valid|
 |81|stagefile.cwl|stagefile-job.yml|NG|valid|
 |82|cat3-tool.cwl|file-literal.yml|NG|valid|
-|83|example/linkfile.cwl|examples/arguments-job.yml|NG|valid(ディレクトリがexampleなのと、javacを要求するのをかえたほうがよい)|
+|83|examples/linkfile.cwl|examples/arguments-job.yml|NG|valid(ディレクトリがexampleなのと、javacを要求するのをかえたほうがよい)|
 |84|nameroot.cwl|wc-job.json|NG|valid|
 |85|dir6.cwl|dir-job.yml|NG|valid|
 |86|nested-array.cwl|nested-array-job.yml|NG|valid|
