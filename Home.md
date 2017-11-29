@@ -95,3 +95,4 @@ And schema_salad_tool check.
 |88|envvar2.cwl|empty.json|NG|valid|
 |89|js-expr-req-wf.cwl|NG|valid|
 |90|initialworkdirrequirement-docker-out.cwl|initialworkdirrequirement-docker-out-job.json|NG|valid|
+|91|count-lines10-wf.cwl|wc-job.json|NG|NG|
