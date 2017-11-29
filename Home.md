@@ -96,3 +96,12 @@ And schema_salad_tool check.
 |89|js-expr-req-wf.cwl|NG|valid|
 |90|initialworkdirrequirement-docker-out.cwl|initialworkdirrequirement-docker-out-job.json|NG|valid|
 |91|count-lines10-wf.cwl|wc-job.json|NG|NG|
+|92|docker-array-secondaryfiles.cwl|docker-array-secondaryfiles-job.json|NG|valid|
+|93|dir7.cwl|dir7.yml|NG|valid|
+|94|file-literal-ex.cwl|empty.json|NG|valid|
+|95|docker-output-dir.cwl|empty.json|NG|valid|
+|96|imported-hint.cwl|empty.json|NG|valid|
+|97|default_path.cwl|default_path_job.yml|NG|valid|
+|98|inline-js.cwl|empty.json|NG|valid|
+|99|recursive-input-directory.cwl|recursive-input-directory.yml|NG|valid|
+|100|null-defined.cwl|empty.json|NG|valid|
