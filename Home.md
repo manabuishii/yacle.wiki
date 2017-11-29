@@ -27,6 +27,13 @@ And schema_salad_tool check.
 |20|wc2-tool.cwl|wc-job.json|NG|valid|
 |21|count-lines1-wf.cwl|wc-job.json|NG|valid|
 |22|count-lines2-wf.cwl|wc-job.json|NG|NG|
-
+|23|count-lines3-wf.cwl|count-lines3-job.jso|NG|valid|
+|24|count-lines4-wf.cwl|count-lines4-job.json|NG|valid|
+|25|count-lines6-wf.cwl|count-lines6-job.json|NG|valid|
+|26|count-lines7-wf.cwl|count-lines6-job.json|NG|valid|
+|27|count-lines5-wf.cwl|empty.json|NG|valid|
+|28|count-lines5-wf.cwl|wc-job.json|NG|valid|
+|29|env-tool1.cwl|env-job.json|NG|valid|
+|30|scatter-wf1.cwl|scatter-job1.json|NG|NG|
 
 
