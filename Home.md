@@ -53,4 +53,4 @@ And schema_salad_tool check.
 |46|count-lines11-wf.cwl|file1-null.json|NG|valid|
 |47|count-lines11-wf.cwl|cat-job.json|NG|valid|
 |48|revsort.cwl|revsort-job.json|NG|valid|
-|49|cat5-tool.cwl|cat-job.json|NG|valid|
+|49|cat5-tool.cwl|cat-job.json|NG|NG|
