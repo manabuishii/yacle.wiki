@@ -74,3 +74,14 @@ And schema_salad_tool check.
 |67|test-cwl-out2.cwl|empty.json|NG|valid|
 |68|glob-expr-list.cwl|abc.json|NG|valid|
 |69|scatter-valuefrom-wf1.cwl|scatter-valuefrom-job1.json|NG|NG|
+|70|scatter-valuefrom-wf2.cwl|scatter-valuefrom-job2.json|NG|valid|
+|71|scatter-valuefrom-wf3.cwl|scatter-valuefrom-job2.json|NG|vaiid|
+|72|scatter-valuefrom-wf4.cwl|scatter-valuefrom-job2.json|NG|valid|
+|73|scatter-valuefrom-wf5.cwl|scatter-valuefrom-job1.json|NG|NG|
+|74|scatter-valuefrom-wf6.cwl|scatter-valuefrom-job3.json|NG|valid|
+|75|conflict-wf.cwl|conflict-job.json|NG|valid|
+|76|dir.cwl|dir-job.yml|NG|valid|
+|77|dir2.cwl|dir-job.yml|NG|valid|
+|78|dir3.cwl|dir3-job.yml|NG|valid|
+|79|dir4.cwl|dir4-job.yml|NG|valid|
+|80|dir5.cwl|dir-job.yml|NG|valid|
