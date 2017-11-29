@@ -7,7 +7,7 @@ And schema_salad_tool check.
 | :-: | :-: | :-: | :-: | :-: |
 |1|bwa-mem-tool.cwl|bwa-mem-job.json|OK|valid|
 |2|binding-test.cwl|bwa-mem-job.json|OK|valid|
-|3|tmap-tool.cwl|tmap-job.json|NG|valid|
+|3|tmap-tool.cwl|tmap-job.json| otiai |valid|
 |4|cat1-testcli.cwl|cat-job.json|NG|valid|
 |5|cat1-testcli.cwl|cat-n-job.json|OK|valid|
 |6|template-tool.cwl|cat-job.json|NG|valid|
