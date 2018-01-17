@@ -26,4 +26,9 @@ Sometimes error happens old Mac environment
 ```
 pip install cwltest --no-dependencies --user
 pip install junit_xml --user
+pip install ruamel.yaml --user
+```
+
+```
+pip install schema_salad --user
 ```
