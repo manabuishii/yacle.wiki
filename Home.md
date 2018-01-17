@@ -1,6 +1,21 @@
 Welcome to the yacle wiki!
 
-Test status of cwltest run with yacle.
+# How to execute test no 1
+
+require
+* cwltest
+* yacle
+
+
+
+```
+cd cwl
+./run_test.sh RUNNER=yacle -n1
+```
+
+# Status
+
+Test status of `cwltest` run with yacle.
 And schema_salad_tool check.
 
 |No|tool(.cwl)|job(.json)|CWL Test|schema_salad_tool|
