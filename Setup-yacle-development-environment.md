@@ -15,8 +15,15 @@ cd cwl
 
 ## cwltest install using pip install --user
 
+Almost case it is success
+
+```
+pip install cwltest
+```
+
 Sometimes error happens old Mac environment
 
 ```
 pip install cwltest --no-dependencies --user
+pip install junit_xml --user
 ```
