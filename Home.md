@@ -1,17 +1,5 @@
 Welcome to the yacle wiki!
 
-# How to execute test no 1
-
-require
-* cwltest
-* yacle
-
-
-
-```
-cd cwl
-./run_test.sh RUNNER=yacle -n1
-```
 
 # Status
 
