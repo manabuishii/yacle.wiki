@@ -28,3 +28,4 @@ JavaScript の処理系が必要だと思われる
 
 `output.txt` の情報を出力するとのことだが、これについては、現在 specification にない。
 Issue を作る
+`File`オブジェクトなので、　`location`などを返す
