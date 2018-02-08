@@ -29,3 +29,18 @@ JavaScript の処理系が必要だと思われる
 `output.txt` の情報を出力するとのことだが、これについては、現在 specification にない。
 Issue を作る
 `File`オブジェクトなので、　`location`などを返す
+
+# No 8
+
+`stdout` の省略形
+`stdout` に、ファイル名がないケース
+その場合、ランダムにファイル名をふる
+
+[Common Workflow Language \(CWL\) Command Line Tool Description, v1\.0\.2](http://www.commonwl.org/v1.0/CommandLineTool.html#stdout)
+
+# No 9
+
+`stdout` の省略形
+`stdout` に、ファイル名があるケース
+
+[Common Workflow Language \(CWL\) Command Line Tool Description, v1\.0\.2](http://www.commonwl.org/v1.0/CommandLineTool.html#stdout)
