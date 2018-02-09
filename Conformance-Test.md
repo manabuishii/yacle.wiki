@@ -55,6 +55,14 @@ Issue を作る。ー＞作った
 # No 11 stderr-shortcut.cwl empty.json
 
 `stderr` の省略形
+`stderr` に、ファイル名がないケース
+その場合、ランダムにファイル名をふる
+
+[Common Workflow Language \(CWL\) Command Line Tool Description, v1\.0\.2](http://www.commonwl.org/v1.0/CommandLineTool.html#stderr)
+
+# No 12 stderr-mediumcut.cwl empty.json
+
+`stderr` の省略形
 `stderr` に、ファイル名があるケース
 
 [Common Workflow Language \(CWL\) Command Line Tool Description, v1\.0\.2](http://www.commonwl.org/v1.0/CommandLineTool.html#stderr)
