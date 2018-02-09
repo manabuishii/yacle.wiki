@@ -48,4 +48,6 @@ Issue を作る
 # No 10
 
 `stderr` のテスト。
+
+`baseCommand` は、ない。
 `arguments` の中に `valueFrom` がある。
