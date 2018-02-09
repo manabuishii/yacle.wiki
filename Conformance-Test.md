@@ -27,7 +27,7 @@ JavaScript の処理系が必要だと思われる
 # No 7
 
 `output.txt` の情報を出力するとのことだが、これについては、現在 specification にない。
-Issue を作る
+Issue を作る。ー＞作った
 `File`オブジェクトなので、　`location`などを返す
 
 # No 8
@@ -45,9 +45,16 @@ Issue を作る
 
 [Common Workflow Language \(CWL\) Command Line Tool Description, v1\.0\.2](http://www.commonwl.org/v1.0/CommandLineTool.html#stdout)
 
-# No 10
+# No 10 stderr.cwl empty.json
 
 `stderr` のテスト。
 
 `baseCommand` は、ない。
 `arguments` の中に `valueFrom` がある。
+
+# No 11 stderr-shortcut.cwl empty.json
+
+`stderr` の省略形
+`stderr` に、ファイル名があるケース
+
+[Common Workflow Language \(CWL\) Command Line Tool Description, v1\.0\.2](http://www.commonwl.org/v1.0/CommandLineTool.html#stderr)
