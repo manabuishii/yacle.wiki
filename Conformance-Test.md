@@ -44,3 +44,8 @@ Issue を作る
 `stdout` に、ファイル名があるケース
 
 [Common Workflow Language \(CWL\) Command Line Tool Description, v1\.0\.2](http://www.commonwl.org/v1.0/CommandLineTool.html#stdout)
+
+# No 10
+
+`stderr` のテスト。
+`arguments` の中に `valueFrom` がある。
