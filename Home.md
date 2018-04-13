@@ -5,7 +5,7 @@ Welcome to the yacle wiki!
 
 Test status of `cwltest` run with yacle.
 And schema_salad_tool check.
-1,2,3,4,5,7,8,9,10,11,12
+
 |No|tool(.cwl)|job(.json)|CWL Test|schema_salad_tool|
 | :-: | :-: | :-: | :-: | :-: |
 |1|bwa-mem-tool.cwl|bwa-mem-job.json|OK|valid|
