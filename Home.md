@@ -5,21 +5,21 @@ Welcome to the yacle wiki!
 
 Test status of `cwltest` run with yacle.
 And schema_salad_tool check.
-
+1,2,3,4,5,7,8,9,10,11,12
 |No|tool(.cwl)|job(.json)|CWL Test|schema_salad_tool|
 | :-: | :-: | :-: | :-: | :-: |
 |1|bwa-mem-tool.cwl|bwa-mem-job.json|OK|valid|
 |2|binding-test.cwl|bwa-mem-job.json|OK|valid|
 |3|tmap-tool.cwl|tmap-job.json| otiai |valid|
-|4|cat1-testcli.cwl|cat-job.json|NG|valid|
+|4|cat1-testcli.cwl|cat-job.json|OK|valid|
 |5|cat1-testcli.cwl|cat-n-job.json|OK|valid|
 |6|template-tool.cwl|cat-job.json|NG|valid|
-|7|cat3-tool.cwl|cat-job.json|NG|valid|
-|8|cat3-tool-shortcut.cwl|cat-job.json|NG|valid|
-|9|cat3-tool-mediumcut.cwl|cat-job.json|NG|valid|
-|10|stderr.cwl|empty.json|NG|valid|
-|11|stderr-shortcut.cwl|empty.json|NG|valid|
-|12|stderr-mediumcut.cwl|empty.json|NG|valid|
+|7|cat3-tool.cwl|cat-job.json|OK|valid|
+|8|cat3-tool-shortcut.cwl|cat-job.json|OK|valid|
+|9|cat3-tool-mediumcut.cwl|cat-job.json|OK|valid|
+|10|stderr.cwl|empty.json|OK|valid|
+|11|stderr-shortcut.cwl|empty.json|OK|valid|
+|12|stderr-mediumcut.cwl|empty.json|OK|valid|
 |13|cat4-tool.cwl|cat-job.json|NG|valid|
 |14|null-expression1-tool.cwl|empty.json|NG|valid|
 |15|null-expression1-tool.cwl|null-expression1-job.json|NG|valid|
