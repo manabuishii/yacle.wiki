@@ -68,7 +68,7 @@ And schema_salad_tool check.
 |58|formattest.cwl|formattest-job.json|NG|valid|
 |59|formattest2.cwl|formattest2-job.json|NG|valid|
 |60|formattest3.cwl|formattest2-job.json|NG|valid|
-|61|optional-output.cwl|cat-job.json|OK|valid|
+|61|optional-output.cwl|cat-job.json|NG|valid|
 |62|step-valuefrom-wf.cwl|step-valuefrom-wf.json|NG|valid|
 |63|step-valuefrom2-wf.cwl|step-valuefrom-job.json|NG|valid|
 |64|step-valuefrom3-wf.cwl|step-valuefrom-job.json|NG|valid|
