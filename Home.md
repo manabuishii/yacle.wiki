@@ -6,9 +6,9 @@ Welcome to the yacle wiki!
 Test status of `cwltest` run with yacle.
 And schema_salad_tool check.
 
-|No|tool(.cwl)|job(.json)|CWL Test|schema_salad_tool|
-| :-: | :-: | :-: | :-: | :-: |
-|1|bwa-mem-tool.cwl|bwa-mem-job.json|OK|valid|
+|No|tool(.cwl)|job(.json)|CWL Test|schema_salad_tool|comment|
+| :-: | :-: | :-: | :-: | :-: | :-: |
+|1|bwa-mem-tool.cwl|bwa-mem-job.json|OK|valid|[CWL conformance test 1に関して \- Qiita](https://qiita.com/manabuishiirb/items/a58dbaf8fe283e8c8d27)|
 |2|binding-test.cwl|bwa-mem-job.json|OK|valid|
 |3|tmap-tool.cwl|tmap-job.json| otiai |valid|
 |4|cat1-testcli.cwl|cat-job.json|OK|valid|
@@ -118,4 +118,4 @@ And schema_salad_tool check.
 |108|shellchar2.cwl|empty.json|NG|valid|
 |109|writable-dir.cwl|empty.json|NG|valid|
 |110|dynresreq.cwl|dynresreq-job.json|NG|valid|
-|111|cat3-nodocker.cwl|file-literal.yml|NG|valid|
+|111|cat3-nodocker.cwl|file-literal.yml|NG|valid|[CWL conformance test 111に関して \- Qiita](https://qiita.com/manabuishiirb/items/562c4f4fe5187c4defe9)|
