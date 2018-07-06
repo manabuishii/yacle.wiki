@@ -32,3 +32,10 @@ pip install ruamel.yaml --user
 ```
 pip install schema_salad --user
 ```
+
+# How to see coverage of conformance test
+
+```
+go install . ;  cwl/run_test.sh RUNNER=yacle &> out
+grep "^Test" out | less
+```
